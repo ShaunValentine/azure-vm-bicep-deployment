@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "vmName": {
+      "value": "cal-vm-01"
+    },
+    "adminUsername": {
+      "value": "azureadmin"
+    },
+    "adminPassword": {
+      "value": "P@ssword123!"
+    },
+    "location": {
+      "value": "uksouth"
+    },
+    "vnetName": {
+      "value": "cal-vnet"
+    },
+    "subnetName": {
+      "value": "cal-subnet"
+    },
+    "vnetAddressPrefix": {
+      "value": "10.0.0.0/16"
+    },
+    "subnetAddressPrefix": {
+      "value": "10.0.1.0/24"
+    },
+    "publicIpName": {
+      "value": "cal-publicip"
+    },
+    "nicName": {
+      "value": "cal-nic"
+    },
+    "nsgName": {
+      "value": "cal-nsg"
+    },
+    "vmSize": {
+      "value": "Standard_B1s"
+    }
+  }
+}
